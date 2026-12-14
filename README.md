@@ -1,43 +1,35 @@
-# LK Launcher — distribuição oficial
+# LK Launcher 1.0.10
 
-Instaladores e atualizações do LK Launcher. Este repositório contém somente
-instruções e arquivos de distribuição; os fontes de desenvolvimento e as chaves
-privadas permanecem fora dele.
+**Windows 10/11 x64** · [Baixar instalador / Download installer](https://github.com/luquez/olimpia-launcher-releases/releases/download/lk-v1.0.10/LichKing-Launcher-Setup-1.0.10.exe) · [Notas da versão / Release notes](https://github.com/luquez/olimpia-launcher-releases/releases/tag/lk-v1.0.10)
 
-## Instalar
+O instalador já inclui Python e Node. Quem usa a Preview 0.8 precisa instalar a versão atual uma vez.
 
-Baixe o [instalador LK Launcher 1.0.1](https://github.com/luquez/olimpia-launcher-releases/releases/download/lk-v1.0.1/LichKing-Launcher-Setup-1.0.1.exe)
-para Windows 10/11 de 64 bits e execute. Python e Node já estão incluídos.
+## Atualização automática
 
-Quem recebeu a Preview 0.8 precisa instalar a versão atual uma vez. Ela corrige a falha
-`[Errno 2] No such file or directory` ao iniciar a atualização do BlackTalon.
+A partir da 1.0.0, o LK consulta o canal `lk-v*` ao abrir. Para receber a nova versão, aguarde a conclusão das tarefas e encerre as sessões de bot ativas. Você também pode usar **Verificar launcher**.
 
-## Atualizações do launcher
+O atualizador verifica a assinatura do manifesto e os hashes dos arquivos antes de trocar a pasta do aplicativo. Se o teste de inicialização falhar, ele restaura a versão anterior. Jogos, perfis e preferências ficam fora dessa troca. Se o GitHub estiver indisponível, a versão instalada continua funcionando.
 
-A partir da 1.0.0, o launcher consulta Releases `lk-v*` ao abrir. Uma versão nova
-é baixada, tem sua assinatura e arquivos verificados e é aplicada quando não há
-operação ou sessão de bot ativa. Se a validação de inicialização falhar, o
-atualizador restaura a versão anterior. Há também o botão **Verificar launcher**.
+## Vision
 
-A indisponibilidade do GitHub não bloqueia a versão já instalada. Contas,
-preferências, perfis e jogos ficam fora da pasta substituída pelo atualizador.
+1. Atualize o Vision original pelo jogo.
+2. Na aba **Vision**, escolha a pasta original e a cópia de trabalho. Use **Vincular cópia** se já tiver uma cópia preparada pelo LK.
+3. Use **Atualizar Vision** para sincronizar ou **Abrir Vision** para sincronizar e jogar. Em caso de falha, clique em **Abrir relatório**.
+
+A primeira preparação e a sincronização de recursos alterados exigem um adaptador local compatível. O instalador não inclui esse adaptador nem arquivos do jogo. Esta edição pública usa integração por arquivos e não oferece injeção em processos.
 
 ## BlackTalon
 
-Na aba BlackTalon, **Atualizar BlackTalon** baixa os arquivos oficiais e faz o
-decrypt. Depois, com o jogo fechado, **Instalar vBot BlackTalon** prepara o bot.
-**Atualizar e jogar** mantém o jogo atualizado e abre o client diretamente.
+Com o jogo fechado, abra a aba **BlackTalon** e use **Atualizar BlackTalon**. Instale o bot na cópia de trabalho e use **Atualizar e jogar**. Dentro do jogo, **Ctrl+Shift+U** abre o bot. Selecione **LK-Bot** e escolha a classe.
 
-A versão 1.0.1 corrige janelas do vBot salvas fora da tela e preserva o log do
-jogo sem bloquear atualizações. Depois de atualizar o launcher, use **Instalar
-vBot BlackTalon** com o jogo fechado para aplicar o pacote corrigido ao jogo já
-instalado. **Ctrl+Shift+U** abre o bot. O novo botão **Instalar terminal** adiciona
-o terminal Lua, acessível por **Ctrl+T**. Modificações locais no bot são
-preservadas e reportadas; o launcher não as substitui silenciosamente.
-A compatibilidade de outros clients continua dependendo de seus adaptadores.
+O pacote inclui o LK-Bot estável 0.19.28. As versões do bot e do launcher são independentes. Para verificar atualizações dos scripts com o jogo aberto, desligue e ligue o LK-Bot. A troca dos arquivos do jogo ou do módulo do bot exige o jogo fechado.
 
-## Canal legado do Olimpia
+## English
 
-As Releases `v1.*` continuam destinadas ao launcher antigo do Olimpia. O canal
-`lk-v*` é separado e não substitui automaticamente o launcher antigo.
-[Última distribuição legada](https://github.com/luquez/olimpia-launcher-releases/releases/latest).
+Use the installer above for a new Windows installation. Existing LK installations check for signed updates at startup. Allow pending tasks to finish and stop active bot sessions before updating.
+
+For Vision, update your original game first. Link your existing working copy in **Vision**, then use **Update Vision** or **Launch Vision**. A compatible local adapter is required for initial preparation and changed resources. The installer does not include the adapter. This public build uses file-based integration only.
+
+## Olimpia
+
+O launcher antigo do Olimpia continua no [canal legado](https://github.com/luquez/olimpia-launcher-releases/releases/latest). As versões `lk-v*` pertencem ao LK Launcher.
