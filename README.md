@@ -1,6 +1,6 @@
-# LK Launcher 1.0.11
+# LK Launcher 1.0.12
 
-**Windows 10/11 x64** · [Baixar instalador / Download installer](https://github.com/luquez/olimpia-launcher-releases/releases/download/lk-v1.0.11/LichKing-Launcher-Setup-1.0.11.exe) · [Notas da versão / Release notes](https://github.com/luquez/olimpia-launcher-releases/releases/tag/lk-v1.0.11)
+**Windows 10/11 x64** · [Baixar instalador / Download installer](https://github.com/luquez/olimpia-launcher-releases/releases/download/lk-v1.0.12/LichKing-Launcher-Setup-1.0.12.exe) · [Notas da versão / Release notes](https://github.com/luquez/olimpia-launcher-releases/releases/tag/lk-v1.0.12)
 
 O instalador já inclui Python e Node. Quem usa a Preview 0.8 precisa instalar a versão atual uma vez.
 
@@ -11,6 +11,8 @@ A partir da 1.0.0, o LK consulta o canal `lk-v*` ao abrir. Para receber a nova v
 O atualizador verifica a assinatura do manifesto e os hashes dos arquivos antes de trocar a pasta do aplicativo. Se o teste de inicialização falhar, ele restaura a versão anterior. Jogos, perfis e preferências ficam fora dessa troca. Se o GitHub estiver indisponível, a versão instalada continua funcionando.
 
 ## Vision
+
+A **1.0.12** reconhece o Vision de 15 de dezembro de 2026. Se aparecer **Build Vision não suportada**, atualize o LK em **Verificar launcher**, feche a cópia do jogo e use **Vision → Atualizar Vision**.
 
 **Adaptador e vBot incluídos desde a 1.0.11.** Você só precisa ter uma instalação original do Vision compatível. O launcher cria uma cópia separada para jogar e mantém o original intacto.
 
@@ -33,6 +35,8 @@ O pacote inclui o LK-Bot estável 0.19.28. As versões do bot e do launcher são
 Use the installer above for a new Windows installation. Existing LK installations check for signed updates at startup. Allow pending tasks to finish and stop active bot sessions before updating.
 
 **The Vision adapter and vBot are included.** Update your original game first. In the **Vision** tab, choose the folder containing `visionot.exe`, keep the suggested destination and select **Prepare Vision + vBot**. Click **Launch Vision**. After logging in, press **Ctrl+Shift+B** and select **Vbot-General**.
+
+LK **1.0.12** supports the December 15, 2026 Vision client. If you see **Unsupported Vision build**, select **Check launcher updates**, close the game working copy and click **Vision → Update Vision**.
 
 Already have an LK working copy? Use **Update Vision**. The launcher checks your local game files. New game builds may require an LK update. The installer does not include the game itself.
 
